@@ -1,0 +1,1282 @@
+{
+    "DK_Tank": {
+        "Kopf": [
+            {
+                "Item": "HC Geweihter Gesichtsschutz des Geißelfürsten",
+                "Quelle": "Eiskronenzitadelle (HC T10 Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "Gesichtsschutz des Geißelfürsten",
+                "Quelle": "Händler (95 Emblem des Frosts)",
+                "Besessen": false
+            },
+            {
+                "Item": "Zerbrochener Widderschädelhelm",
+                "Quelle": "Eiskronenzitadelle 25(Lady Todeswisper)",
+                "Besessen": false
+            }
+        ],
+        "Hals": [
+            {
+                "Item": "HC Malachitschlinge",
+                "Quelle": "Eiskronenzitadelle 25(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "Galleverkrustetes Medallion",
+                "Quelle": "Eiskronenzitadelle 25(Modermiene)",
+                "Besessen": false
+            },
+            {
+                "Item": "Mark'gars Kratzender Halsreif",
+                "Quelle": "Eiskronenzitadelle 10(Lord Mark'gar)",
+                "Besessen": false
+            }
+        ],
+        "Schulter": [
+            {
+                "Item": "HC Geweihte Schulterstücke des Geißelfürsten",
+                "Quelle": "Eiskronenzitadelle (HC T-10 Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "Schulterstücke des Geißelfürsten",
+                "Quelle": "Händler (95 Embleme des Frosts)",
+                "Besessen": false
+            },
+            {
+                "Item": "Schulterstücke des Kommandanten der Knochenwache",
+                "Quelle": "Eiskronenzitadelle 25(Luftschlacht)",
+                "Besessen": false
+            }
+        ],
+        "Rücken": [
+            {
+                "Item": "HC Königlicher Purpurumhang",
+                "Quelle": "Eiskronenzitalle 25(Rat der Blutprinzen)",
+                "Besessen": false
+            },
+            {
+                "Item": "Winterumhang der Schildwache",
+                "Quelle": "Händler (95 Embleme des Frosts)",
+                "Besessen": false
+            },
+            {
+                "Item": "Umhang der vielen Häute",
+                "Quelle": "Eiskronenzitadelle 10(Fauldarm)",
+                "Besessen": false
+            }
+        ],
+        "Brust": [
+            {
+                "Item": "HC Geweihter Brustschutz des Geißelfürsten",
+                "Quelle": "Eiskronenzitadelle (HC T10-Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "Brustschutz des Geißelfürsten",
+                "Quelle": "Eiskronenzitadelle (95 Embleme des Frosts)",
+                "Besessen": false
+            }
+        ],
+        "Armschienen": [
+            {
+                "Item": "HC Gargoylespeichelarmschienen",
+                "Quelle": "Eiskronenzitadelle 10(Todesbringer Saurfang)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Armschienen der dunklen Abrechnung",
+                "Quelle": "Eiskronenzitadelle 25(Lord Mark'gar)",
+                "Besessen": false
+            },
+            {
+                "Item": "Gargoylespeichelarmschienen",
+                "Quelle": "Eiskronenzitadelle 10(Todesbringer Saurfang)",
+                "Besessen": false
+            },
+            {
+                "Item": "Armschienen der dunklen Abrechnung",
+                "Quelle": "Eiskronenzitadelle 25(Lord Mark'gar)",
+                "Besessen": false
+            }
+        ],
+        "Handschuhe": [
+            {
+                "Item": "HC Geweihte Handschützer des Geißelfürsten",
+                "Quelle": "Eiskronenzitadelle (HC T10-Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "Handschützer des Geißelfürsten",
+                "Quelle": "Eiskronenzitadelle (95 Embleme des Frosts)",
+                "Besessen": false
+            }
+        ],
+        "Gürtel": [
+            {
+                "Item": "HC Gürtel der gebrochenen Knochen",
+                "Quelle": "Eiskronenzitadelle 25(Fauldarm)",
+                "Besessen": false
+            },
+            {
+                "Item": "Gürtel der gebrochenen Knochen",
+                "Quelle": "Eiskronenzitadelle 25(Fauldarm)",
+                "Besessen": false
+            },
+            {
+                "Item": "Grünspankettengürtel",
+                "Quelle": "Händler (60 Embleme des Frosts)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Eisengürtel der Ymirjar",
+                "Quelle": "Eiskronenzitadelle 10(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "Eisengürtel der Ymirjar",
+                "Quelle": "Eiskronenzitadelle 10(Valithria Traumwandler)",
+                "Besessen": false
+            }
+        ],
+        "Beine": [
+            {
+                "Item": "HC Geweihte Beinschützer des Geißelfürsten",
+                "Quelle": "Eiskronenzitadelle (HC T10 Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "Beinschützer des Geißelfürsten",
+                "Quelle": "Eiskronenzitadelle (95 Embleme des Frosts)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Todgeschmiedete Beinplatten",
+                "Quelle": "Eiskronenzitadelle 10(Todesbrinder Saurfang)",
+                "Besessen": false
+            },
+            {
+                "Item": "Todgeschmiedete Beinplatten",
+                "Quelle": "Eiskronenzitadelle 10(Todesbrinder Saurfang)",
+                "Besessen": false
+            }
+        ],
+        "Füße": [
+            {
+                "Item": "HC Treter der bevorstehenden Wiederbelebung",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "Treter der bevorstehenden Wiederbelebung",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "Treter des Abkömmlings",
+                "Quelle": "Das Rubinsanktum 10(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Treter des Abkömmlings",
+                "Quelle": "Das Rubinsanktum 10(Halion)",
+                "Besessen": false
+            }
+        ],
+        "Ringe": [
+            {
+                "Item": "HC Deviums ewigkalter Ring",
+                "Quelle": "Eiskronenzitadelle 25(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Molochband",
+                "Quelle": "Eiskronenzitadelle 25(Lady Todeswisper)",
+                "Besessen": false
+            },
+            {
+                "Item": "Molochband",
+                "Quelle": "Eiskronenzitadelle 25(Lady Todeswisper)",
+                "Besessen": false
+            },
+            {
+                "Item": "Deviums ewigkalter Ring",
+                "Quelle": "Eiskronenzitadelle 25(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "Blutiger Ring der Monstrosität",
+                "Quelle": "Eiskronenzitadelle 10(Luftschlacht)",
+                "Besessen": false
+            },
+            {
+                "Item": "Äschernes Band des Endlosen Mutes",
+                "Quelle": "Ruf (Äschernes Verdikt)",
+                "Besessen": false
+            }
+        ],
+        "Schmuck": [
+            {
+                "Item": "HC Sindragosas makelloser Fangzahn",
+                "Quelle": "Eiskronenzitadelle 25(Sindragosa)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Versteinerte Zwielichtschuppe",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "Versteinerte Zwielichtschuppe",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "Sindragosas makelloser Fangzahn",
+                "Quelle": "Eiskronenzitadelle 25(Sindragosa)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Unidentifiziebares Organ",
+                "Quelle": "Eiskronenzitadelle 10(Professor Seuchenmord)",
+                "Besessen": false
+            },
+            {
+                "Item": "Korrodierter Skelettschlüssel",
+                "Quelle": "Händler (60 Embleme des Frosts)",
+                "Besessen": false
+            },
+            {
+                "Item": "Fährmünze der Toten",
+                "Quelle": "Eiskronenzitadelle 25(Luftschlacht)",
+                "Besessen": false
+            }
+        ],
+        "Waffe": [
+            {
+                "Item": "HC Glorenzelg, die Hohe Klinge der Silbernen Hand",
+                "Quelle": "Eiskronenzitadelle 25(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "Hc Schwurbinder, Kraft des Waldläufergenerals",
+                "Quelle": "Eiskronenzitadelle 25(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "Glorenzelg, die Hohe Klinge der Silbernen Hand",
+                "Quelle": "Eiskronenzitadelle 25(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "Schwurbinder, Kraft des Waldläufergenerals",
+                "Quelle": "Eiskronenzitadelle 25(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Ramaladnis Schächterklinge",
+                "Quelle": "Eiskronenzitadelle 10(Todesbringer Saurfang)",
+                "Besessen": false
+            },
+            {
+                "Item": "Ramaladnis Schächterklinge",
+                "Quelle": "Eiskronenzitadelle 10(Todesbringer Saurfang)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Ochsenherz",
+                "Quelle": "Eiskronenzitadelle 10(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "Ochsenherz",
+                "Quelle": "Eiskronenzitadelle 10(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Gruftmacher",
+                "Quelle": "Eiskronenzitadelle 25(Rat der Blutprinzen)",
+                "Besessen": false
+            },
+            {
+                "Item": "Gruftmacher",
+                "Quelle": "Eiskronenzitadelle 25(Rat der Blutprinzen)",
+                "Besessen": false
+            }
+        ],
+        "Siegel": [
+            {
+                "Item": "Siegel der Anmaßung",
+                "Quelle": "Händler (25 Embleme des Triumphs)",
+                "Besessen": false
+            },
+            {
+                "Item": "Siegel des Knochengreifen",
+                "Quelle": "Händler (30 Embleme des Frosts)",
+                "Besessen": false
+            }
+        ]
+    },
+    "DK_DD": {
+        "Kopf": [
+            {
+                "Item": "HC Geweihter Helm des Geißelfürsten",
+                "Quelle": "Eiskronenzitadelle (HC T10 Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "Helm des Geißelfürsten",
+                "Quelle": "Händler (95 Emblem des Frosts)",
+                "Besessen": false
+            }
+        ],
+        "Hals": [
+            {
+                "Item": "HC Penumbraanhänger",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "Penumbraanhänger",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Lana'thels Kette der Geißelung",
+                "Quelle": "Das Eiskronenzitadelle 25(Blutkönigin Lana'thel)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Halsband der hochmütigen Verachtung",
+                "Quelle": "Eiskronenzitadelle 10(Blutkönigin Lana'thel)",
+                "Besessen": false
+            },
+            {
+                "Item": "Lana'thels Kette der Geißelung",
+                "Quelle": "Das Eiskronenzitadelle 25(Blutkönigin Lana'thel)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Onyxnackenschutz der Ahn'kahar",
+                "Quelle": "Das Eiskronenzitadelle 25(Blutkönigin Lana'thel)",
+                "Besessen": false
+            },
+            {
+                "Item": "Onyxnackenschutz der Ahn'kahar",
+                "Quelle": "Das Eiskronenzitadelle 25(Blutkönigin Lana'thel)",
+                "Besessen": false
+            }
+        ],
+        "Schulter": [
+            {
+                "Item": "Schulterplatten des Geißelfürsten",
+                "Quelle": "Eiskronenzitadelle (T-10 Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "Schulterplatten des Geißelfürsten",
+                "Quelle": "Händler (95 Embleme des Frosts)",
+                "Besessen": false
+            }
+        ],
+        "Rücken": [
+            {
+                "Item": "HC Gewundenes Laken",
+                "Quelle": "Eiskronenzitalle 25(Modermiene)",
+                "Besessen": false
+            },
+            {
+                "Item": "Gewundenes Laken",
+                "Quelle": "Eiskronenzitalle 25(Modermiene)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Saronitgargoyleumhang",
+                "Quelle": "Eiskronenzitadelle 10(Luftschlacht)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Schlächterumhang des Schattengewölbes",
+                "Quelle": "Eiskronenzitadelle 25(Luftschlacht)",
+                "Besessen": false
+            }
+        ],
+        "Brust": [
+            {
+                "Item": "HC Kampfplatte des Geißelfürsten",
+                "Quelle": "Eiskronenzitadelle (HC T10 Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "Kampfplatte des Geißelfürsten",
+                "Quelle": "Händler (95 Embleme des Frosts)",
+                "Besessen": false
+            }
+        ],
+        "Armschienen": [
+            {
+                "Item": "HC Armschienen aus Eisbärenklauen",
+                "Quelle": "Eiskronenzitadelle 25(Luftschlacht)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Taigabindungen",
+                "Quelle": "Eiskronenzitadelle 10(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "Taigabindungen",
+                "Quelle": "Eiskronenzitadelle 10(Valithria Traumwandler)",
+                "Besessen": false
+            }
+        ],
+        "Handschuhe": [
+            {
+                "Item": "HC Geweihte Stulpen des Geißelfürsten",
+                "Quelle": "Eiskronenzitadelle (HC T10 Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "Stulpen des Geißelfürsten",
+                "Quelle": "Händler (60 Embleme des Frosts)",
+                "Besessen": false
+            }
+        ],
+        "Gürtel": [
+            {
+                "Item": "HC Verbund des Eisigen Gespenstes",
+                "Quelle": "Eiskronenzitadelle 25(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "Verbund des Eisigen Gespenstes",
+                "Quelle": "Eiskronenzitadelle 25(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Geätzter Drachenknochengurt",
+                "Quelle": "Eiskronenzitadelle 10(Sindragosa)",
+                "Besessen": false
+            },
+            {
+                "Item": "Geätzter Drachenknochengurt",
+                "Quelle": "Eiskronenzitadelle 10(Sindragosa)",
+                "Besessen": false
+            },
+            {
+                "Item": "Bösartiger Gurt",
+                "Quelle": "Händler (60 Embleme des Frosts)",
+                "Besessen": false
+            }
+        ],
+        "Beine": [
+            {
+                "Item": "HC Beinplatten des Geißelhäschers",
+                "Quelle": "Eiskronenzitadelle 25(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "Beinplatten des Geißelhäschers",
+                "Quelle": "Eiskronenzitadelle 25(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Beinschützer der Kriegsmaid",
+                "Quelle": "Eiskronenzitadelle 10(Rat der Blutprinzen)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Beinplatten des ätherischen Kampfes",
+                "Quelle": "Eiskronenzitadelle 10(Sindragosa)",
+                "Besessen": false
+            }
+        ],
+        "Füße": [
+            {
+                "Item": "HC Vormarsch der Apokalypse",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "Vormarsch der Apokalypse",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            }
+        ],
+        "Ringe": [
+            {
+                "Item": "Äschernes Band der Macht",
+                "Quelle": "Ruf (Das Äscherne Verdikt)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Macht der Seuche",
+                "Quelle": "Eiskronenzitadelle 25(Fauldarm)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Zarithrians Opfergabe",
+                "Quelle": "Das Rubinsanktum 10(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "Macht der Seuche",
+                "Quelle": "Eiskronenzitadelle 25(Fauldarm)",
+                "Besessen": false
+            },
+            {
+                "Item": "Ring aus faulenden Sehnen",
+                "Quelle": "Eiskronenzitadelle 25(Trash)",
+                "Besessen": false
+            },
+            {
+                "Item": "Zarithrians Opfergabe",
+                "Quelle": "Das Rubinsanktum 10(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Kreis des Skelettfürsten",
+                "Quelle": "Eiskronenzitadelle 25(Luftschlacht)",
+                "Besessen": false
+            }
+        ],
+        "Schmuck": [
+            {
+                "Item": "HC Geschärfte Zwielichtschuppe",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Wille des Todesbringers",
+                "Quelle": "Eiskronenzitadelle 25(Todesbringer Saurfang)",
+                "Besessen": false
+            },
+            {
+                "Item": "Geschärfte Zwielichtschuppe",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "Wille des Todesbringers",
+                "Quelle": "Eiskronenzitadelle 25(Todesbringer Saurfang)",
+                "Besessen": false
+            }
+        ],
+        "Waffe": [
+            {
+                "Item": "Schattengram",
+                "Quelle": "Eiskronenzitadelle (Quest)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Glorenzelg, die Hohe Klinge der Silbernen Hand",
+                "Quelle": "Eiskronenzitadelle 25(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "Hc Schwurbinder, Kraft des Waldläufergenerals",
+                "Quelle": "Eiskronenzitadelle 25(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Kriegsstreitkolben von Menethil",
+                "Quelle": "Eiskronenzitadelle 10(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "Schattenschneide",
+                "Quelle": "Eiskronenzitadelle (Quest)",
+                "Besessen": false
+            },
+            {
+                "Item": "Kriegsstreitkolben von Menethil",
+                "Quelle": "Eiskronenzitadelle 10(Der Lichkönig)",
+                "Besessen": false
+            }
+        ],
+        "Siegel": [
+            {
+                "Item": "Siegel des Gehenkten",
+                "Quelle": "Händler (30 Embleme des Frosts)",
+                "Besessen": false
+            }
+        ]
+    },
+    "Dudu_Heal": {
+        "Kopf": [
+            {
+                "Item": "HC Geweihter peitschergewirkter Helm",
+                "Quelle": "Eiskronenzitadelle (HC T10 Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "Peitschergewirkter Helm",
+                "Quelle": "Händler (95 Emblem des Frosts)",
+                "Besessen": false
+            }
+        ],
+        "Hals": [
+            {
+                "Item": "HC Amulett der Knochenschildwache",
+                "Quelle": "Eiskronenzitadelle 25(Lord Mark'gar)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Amulett der Knochenschildwache",
+                "Quelle": "Eiskronenzitadelle 25(Lord Mark'gar)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Halsreif aus schmutzigen Diamanten",
+                "Quelle": "Eiskronenzitadelle 10(Modermiene)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Purpurroter Halsreif der Blutkönigin",
+                "Quelle": "Eiskronenzitadelle 25(BLutkönigin Lana'thel)",
+                "Besessen": false
+            }
+        ],
+        "Schulter": [
+            {
+                "Item": "HC Geweihte peitschergewirkte Schulterstücke",
+                "Quelle": "Eiskronenzitadelle (T-10 Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "Peitschergewirkte Schulterstücke",
+                "Quelle": "Eiskronenzitadelle (60 Embleme des Frosts)",
+                "Besessen": false
+            }
+        ],
+        "Rücken": [
+            {
+                "Item": "HC Großumhang des bekehrten Champions",
+                "Quelle": "Eiskronenzitadelle 25(Todesbringer Saurfang)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Zerfetztes Cape des Frostbinders",
+                "Quelle": "Eiskronenzitadelle 25(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Cape des Betrübnisheilers",
+                "Quelle": "Eiskronenzitadelle 10(Rat der Blutprinzen)",
+                "Besessen": false
+            },
+            {
+                "Item": "Großumhang des bekehrten Champions",
+                "Quelle": "Eiskronenzitadelle 25(Todesbringer Saurfang)",
+                "Besessen": false
+            },
+            {
+                "Item": "Zerfetztes Cape des Frostbinders",
+                "Quelle": "Eiskronenzitadelle 25(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "Cape des Betrübnisheilers",
+                "Quelle": "Eiskronenzitadelle 10(Rat der Blutprinzen)",
+                "Besessen": false
+            }
+        ],
+        "Brust": [
+            {
+                "Item": "HC Blutrote Seidenroben",
+                "Quelle": "Eiskronenzitadelle 25(Rat der Blutprinzen)",
+                "Besessen": false
+            },
+            {
+                "Item": "Tracht aus Fichte und Tanne",
+                "Quelle": "Händler (95 Embleme des Frosts)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Blutseelengewandung",
+                "Quelle": "Eiskronenzitadelle 10(Rat der Blutprinzen)",
+                "Besessen": false
+            },
+            {
+                "Item": "Blutrote Seidenroben",
+                "Quelle": "Eiskronenzitadelle 25(Rat der Blutprinzen)",
+                "Besessen": false
+            }
+        ],
+        "Armschienen": [
+            {
+                "Item": "HC Armschienen der feurigen Nacht",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Armschienen des ewigen Träumens",
+                "Quelle": "Eiskronenzitadelle 25(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC  Ärmel des Todeschirurgen",
+                "Quelle": "Eiskronenzitadelle 25(Modermiene)",
+                "Besessen": false
+            }
+        ],
+        "Handschuhe": [
+            {
+                "Item": "HC Geweihte peitschergewirkte Stulpen",
+                "Quelle": "Eiskronenzitadelle (T-10 Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "Peitschergewirkte Stulpen",
+                "Quelle": "Eiskronenzitadelle (60 Embleme des Frosts)",
+                "Besessen": false
+            }
+        ],
+        "Gürtel": [
+            {
+                "Item": "HC Blutiger Kittel des Professors",
+                "Quelle": "Eiskronenzitadelle 25(Professor Seuchenmord)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Zerschmetternder Eisgespenstergürtel",
+                "Quelle": "Eiskronenzitadelle 25(Lord Mark'gar)",
+                "Besessen": false
+            }
+        ],
+        "Beine": [
+            {
+                "Item": "HC Geweihte peitschergewirkte Beinplatten",
+                "Quelle": "Eiskronenzitadelle 25(HC T10 Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "Peitschergewirkte Beinplatten",
+                "Quelle": "Händler (95 Embleme des Frosts)",
+                "Besessen": false
+            }
+        ],
+        "Füße": [
+            {
+                "Item": "HC Stiefel des Seuchenwissenschaftlers",
+                "Quelle": "Eiskronenzitadelle 25(Fauldarm)",
+                "Besessen": false
+            }
+        ],
+        "Ringe": [
+            {
+                "Item": "HC Ring der phasenweisen Regeneration",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "Äschernes Band der endlosen Weisheit",
+                "Quelle": "Ruf (Das Ärscherne Verdikt)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Erinnerung von Malygos",
+                "Quelle": "Eiskronenzitadelle 25(Sindragosa)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Mark'gars kaltes Auge",
+                "Quelle": "Eiskronenzitadelle 25(Lord Mark'gar)",
+                "Besessen": false
+            },
+            {
+                "Item": "Erinnerung von Malygos",
+                "Quelle": "Eiskronenzitadelle 25(Sindragosa)",
+                "Besessen": false
+            },
+            {
+                "Item": "Mark'gars kaltes Auge",
+                "Quelle": "Eiskronenzitadelle 25(Lord Mark'gar)",
+                "Besessen": false
+            }
+        ],
+        "Schmuck": [
+            {
+                "Item": "HC Leuchtende Zwielichtschuppe",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Althors Abakus",
+                "Quelle": "Eiskronenzitadelle 25(Luftschiff)",
+                "Besessen": false
+            },
+            {
+                "Item": "Leuchtende Zwielichtschuppe",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "Geläuterter Mondstaub",
+                "Quelle": "Händler (60 Embleme des Frosts)",
+                "Besessen": false
+            }
+        ],
+        "Waffe": [
+            {
+                "Item": "HC Trauma",
+                "Quelle": "Eiskronenzitadelle 25(Modermiene)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Königliches Szepter von Terenas II",
+                "Quelle": "Eiskronenzitadelle 25(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Tel'thas, Dolch des Blutkönigs",
+                "Quelle": "Eiskronenzitadelle 10(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Gefrorener Knochenstachel",
+                "Quelle": "Eiskronenzitadelle 25(Lord Mark'gar)",
+                "Besessen": false
+            },
+            {
+                "Item": "Trauma",
+                "Quelle": "Eiskronenzitadelle 25(Modermiene)",
+                "Besessen": false
+            },
+            {
+                "Item": "Königliches Szepter von Terenas II",
+                "Quelle": "Eiskronenzitadelle 25(Der Lichkönig)",
+                "Besessen": false
+            }
+        ],
+        "Offhand": [
+            {
+                "Item": "HC Sonnenuhr der ewigen Abenddämmerung",
+                "Quelle": "Eiskronenzitadelle 25(Sindragosa)",
+                "Besessen": false
+            },
+            {
+                "Item": "Sonnenuhr der ewigen Abenddämmerung",
+                "Quelle": "Eiskronenzitadelle 25(Sindragosa)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Schattenseidenspindel",
+                "Quelle": "Eiskronenzitadelle 25(Rat der Blutprinzen)",
+                "Besessen": false
+            },
+            {
+                "Item": "Schattenseidenspindel",
+                "Quelle": "Eiskronenzitadelle 25(Rat der Blutprinzen)",
+                "Besessen": false
+            }
+        ],
+        "Götze": [
+            {
+                "Item": "Götze der schwarzen Weide",
+                "Quelle": "Händler (30 Embleme des Frosts)",
+                "Besessen": false
+            },
+            {
+                "Item": "Götze der Erweckung",
+                "Quelle": "Händler (25 Embleme der Ehre)",
+                "Besessen": false
+            }
+        ]
+    },
+    "Dudu_Tank": {
+        "Kopf": [
+            {
+                "Item": "HC Geweihter peitschergewirkter Kopfschutz",
+                "Quelle": "Eiskronenzitadelle (HC T10 Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "Peitschergewirkter Kopfschutz",
+                "Quelle": "Händler (95 Emblem des Frosts)",
+                "Besessen": false
+            }
+        ],
+        "Hals": [
+            {
+                "Item": "HC Galleverkrustetes Medaillon",
+                "Quelle": "Eiskronenzitadelle 25(Modermiene)",
+                "Besessen": false
+            },
+            {
+                "Item": "Galleverkrustetes Medallion",
+                "Quelle": "Eiskronenzitadelle 25(Modermiene)",
+                "Besessen": false
+            },
+            {
+                "Item": "Mark'gars Kratzender Halsreif",
+                "Quelle": "Eiskronenzitadelle 10(Lord Mark'gar)",
+                "Besessen": false
+            }
+        ],
+        "Schulter": [
+            {
+                "Item": "HC Geweihte peitschergewirkte Schulterpolster",
+                "Quelle": "Eiskronenzitadelle (T-10 Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "Peitschergewirkte Schulterpolster",
+                "Quelle": "Händler (60 Embleme des Frosts)",
+                "Besessen": false
+            },
+            {
+                "Item": "Schulterstücke des Kommandanten der Knochenwache",
+                "Quelle": "Eiskronenzitadelle (Luftschlacht)",
+                "Besessen": false
+            }
+        ],
+        "Rücken": [
+            {
+                "Item": "Winterumhang der Schildwache",
+                "Quelle": "Händler (50 Embleme des Frosts)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Königlicher Purpurumhang",
+                "Quelle": "Eiskronenzitadelle 25(Rat der Blutprinzen)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Schlächterumhang des Schattengewölbes",
+                "Quelle": "Eiskronenzitadelle 25(Luftschlacht)",
+                "Besessen": false
+            }
+        ],
+        "Brust": [
+            {
+                "Item": "HC Ikfirus' Wundersack",
+                "Quelle": "Eiskronenzitadelle 25(Luftschlacht)",
+                "Besessen": false
+            }
+        ],
+        "Armschienen": [
+            {
+                "Item": "HC Schattenarmbänder",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Toskks maximierte Handgelenksschützer",
+                "Quelle": "Eiskronenzitadelle 25(Todesbringer Saurfang)",
+                "Besessen": false
+            },
+            {
+                "Item": "Schattenarmbänder",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "Toskks maximierte Handgelenksschützer",
+                "Quelle": "Eiskronenzitadelle 25(Todesbringer Saurfang)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Unterarmschienen der Frostwyrmkönigin",
+                "Quelle": "Eiskronenzitadelle 10(Sindragosa)",
+                "Besessen": false
+            },
+            {
+                "Item": "Unterarmschienen der Frostwyrmkönigin",
+                "Quelle": "Eiskronenzitadelle 10(Sindragosa)",
+                "Besessen": false
+            }
+        ],
+        "Handschuhe": [
+            {
+                "Item": "HC Aldrianas Handschuhe der Geheimhaltung",
+                "Quelle": "Eiskronenzitadelle 25(Modermiene)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Geheihte peitschergewirkter Handschutz",
+                "Quelle": "Eiskronenzitadelle 25(HC T10 Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Geißelwürger",
+                "Quelle": "Eiskronenzitadelle 25(Modermiene)",
+                "Besessen": false
+            },
+            {
+                "Item": "Peitschergewirkter Handschutz",
+                "Quelle": "Händler(60 Embleme des Frosts)",
+                "Besessen": false
+            }
+        ],
+        "Gürtel": [
+            {
+                "Item": "HC Astrylians Vernähter Gurt",
+                "Quelle": "Eiskronenzitadelle 25(Professor Seuchenmord)",
+                "Besessen": false
+            },
+            {
+                "Item": "Rachsüchtige Schlinge",
+                "Quelle": "Händler(60 Embleme des Forsts)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Geflochtener Gürtel des Seelendiebs",
+                "Quelle": "Eiskronenzitadelle 10(Lady Todeswisper)",
+                "Besessen": false
+            }
+        ],
+        "Beine": [
+            {
+                "Item": "HC Geweihte peitschergewirkte Beinschützer",
+                "Quelle": "Eiskronenzitadelle 25(HC T10 Set Token)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Gangranöse Gamaschen",
+                "Quelle": "Eiskronenzitadelle 25(Modermiene)",
+                "Besessen": false
+            },
+            {
+                "Item": "Peitschergewirkte Beinschützer",
+                "Quelle": "Händler(95 Embleme des Frosts)",
+                "Besessen": false
+            }
+        ],
+        "Füße": [
+            {
+                "Item": "HC Gefrorene Pelzstiefel",
+                "Quelle": "Eiskronenzitadelle 25(Lord Mark'gar)",
+                "Besessen": false
+            },
+            {
+                "Item": "Taldarams weiche Pantoffeln",
+                "Quelle": "Eiskronenzitadelle 10(Rat der Blutprinzen)",
+                "Besessen": false
+            }
+        ],
+        "Ringe": [
+            {
+                "Item": "HC Deviums ewigkalter Ring",
+                "Quelle": "Eiskronenzitadelle 25(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Saphirring der Frostbrut",
+                "Quelle": "Eiskronenzitadelle 25(Valithria Traumwandler)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Saurfangs kaltgeschmiedetes Band",
+                "Quelle": "Eiskronenzitadelle 10(Todesbringer Saurfang)",
+                "Besessen": false
+            }
+        ],
+        "Schmuck": [
+            {
+                "Item": "HC Sindragosas makelloser Fangzahn",
+                "Quelle": "Eiskronenzitadelle 25(Sindragosa)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Unidentifizierbares Organ",
+                "Quelle": "Eiskronenzitadelle 10(Professor Seuchenmord)",
+                "Besessen": false
+            },
+            {
+                "Item": "Korridierter Skelettschlüssel",
+                "Quelle": "Händler (60 Embleme des Frosts)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Versteinerte Zwielichtschuppe",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "Versteinerte Zwielichtschuppe",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            }
+        ],
+        "Waffe": [
+            {
+                "Item": "HC Schwurbinder, Kraft des Waldläufergenerals",
+                "Quelle": "Eiskronenzitadelle 25(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Blutfall",
+                "Quelle": "Eiskronenzitadelle 25(Blutkönigin Lana'thel)",
+                "Besessen": false
+            }
+        ],
+        "Götze": [
+            {
+                "Item": "Götze des weinenden Mondes",
+                "Quelle": "Händler (30 Embleme des Frosts)",
+                "Besessen": false
+            }
+        ]
+    },
+    "Hunter": {
+        "Kopf": [
+            {
+                "Item": "HC Geweihtes Kopfstück des Blutjägers der Ahn'Kahar",
+                "Quelle": "Eiskronenzitadelle (HC T10 Set Token)",
+                "Besessen": false
+            }
+        ],
+        "Hals": [
+            {
+                "Item": "HC Sindragosas grausame Klaue",
+                "Quelle": "Eiskronenzitadelle 25(Sindragosa)",
+                "Besessen": false
+            }
+        ],
+        "Schulter": [
+            {
+                "Item": "HC Geweihte Schiftung des Blutjägers der Ahn'Kahar",
+                "Quelle": "Eiskronenzitadelle (HC T10 Set Token)",
+                "Besessen": false
+            }
+        ],
+        "Rücken": [
+            {
+                "Item": "HC Schlächterumhang des Schattengewölbes",
+                "Quelle": "Eiskronenzitadelle 25(Luftschlacht)",
+                "Besessen": false
+            }
+        ],
+        "Brust": [
+            {
+                "Item": "HC Geweihte Tunika des Blutjägers der Ahn'Kahar",
+                "Quelle": "Eiskronenzitadelle (HC T10 Set Token)",
+                "Besessen": false
+            }
+        ],
+        "Armschienen": [
+            {
+                "Item": "HC Schattenarmbänder",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            }
+        ],
+        "Handschuhe": [
+            {
+                "Item": "HC Geweihte Handschützer des Blutjägers der Ahn'Kahar",
+                "Quelle": "Eiskronenzitadelle (HC T10 Set Token)",
+                "Besessen": false
+            }
+        ],
+        "Beine": [
+            {
+                "Item": "HC Gamaschen des Nordlichts",
+                "Quelle": "Eiskronenzitadelle 25(Lady Todeswisper)",
+                "Besessen": false
+            }
+        ],
+        "Füße": [
+            {
+                "Item": "HC Wiederkehrende Schritte",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Gefrorene Pelzstiefel",
+                "Quelle": "Eiskronenzitadelle 25(Lord Mark'gar)",
+                "Besessen": false
+            }
+        ],
+        "Ringe": [
+            {
+                "Item": "HC Siegel des Zwielichts",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Saphirring der Frostbrut",
+                "Quelle": "Eiskronenzitadelle 25(Valithria Traumwandler)",
+                "Besessen": false
+            }
+        ],
+        "Schmuck": [
+            {
+                "Item": "HC Geschärfte Zwielichtschuppe",
+                "Quelle": "Das Rubinsanktum 25(Halion)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Wille des Todesbringers",
+                "Quelle": "Eiskronenzitadelle 25(Todesbringer Saurfang)",
+                "Besessen": false
+            },
+            {
+                "Item": "Wille des Todesbringers",
+                "Quelle": "Eiskronenzitadelle 25(Todesbringer Saurfang)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Flüsternder Gezahnter Schädel",
+                "Quelle": "Eiskronenzitadelle 10(Lady Todeswisper)",
+                "Besessen": false
+            }
+        ],
+        "Waffe": [
+            {
+                "Item": "HC Schwurbinder, Kraft des Waldläufergenerals",
+                "Quelle": "Eiskronenzitadelle 25(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Besudelter Zweig von Nordrassil",
+                "Quelle": "Eiskronenzitadelle 10(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Hersirs Großspeer",
+                "Quelle": "Eiskronenzitadelle 10(Rat der Blutprinzen)",
+                "Besessen": false
+            },
+            {
+                "Item": "Schwurbinder, Kraft des Waldläufergenerals",
+                "Quelle": "Eiskronenzitadelle 25(Der Lichkönig)",
+                "Besessen": false
+            }
+        ],
+        "Fernkampf": [
+            {
+                "Item": "HC Fal'inrush, Verteidiger von Quel'thalas",
+                "Quelle": "Eiskronenzitadelle 25(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Zods Repetierlangbogen",
+                "Quelle": "Eiskronenzitadelle 25(Lady Todeswisper)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Windläufers Herzsucher",
+                "Quelle": "Eiskronenzitadelle 25(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "Schwurbinder, Kraft des Waldläufergenerals",
+                "Quelle": "Eiskronenzitadelle 25(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "Fal'inrush, Verteidiger von Quel'thalas",
+                "Quelle": "Eiskronenzitadelle 25(Der Lichkönig)",
+                "Besessen": false
+            },
+            {
+                "Item": "HC Knochenbogen der Njorndar",
+                "Quelle": "Eiskronenzitadelle 10(Lady Todeswisper)",
+                "Besessen": false
+            }
+        ]
+    }
+}
